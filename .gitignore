@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.tmp
+reproducer-runs/
+raw-artifacts/
+private-advisory/
+asan-*.txt
+*.wasm
+*.patch
